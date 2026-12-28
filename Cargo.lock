@@ -446,9 +446,9 @@ dependencies = [
 
 [[package]]
 name = "parsip"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "40cacf2ab145cc54b283e5067a3bc4f7b929faeeda207d93894a6f06442515b5"
+checksum = "6ac7ec0f3b82c9d8057409e140861c53b126a3509ea643073d28fc6a6108b77f"
 dependencies = [
  "nom",
 ]
